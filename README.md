@@ -29,21 +29,4 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
 </div>
 
-###
-
-<div align="right">
-  <a href="https://discordapp.com/users/_p4rad0xxx_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"/>
-  </a>
-  <a href="mailto:ilp4rad0xli@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"/>
-  </a>
-</div>
-
-###
-
 <img src="https://raw.githubusercontent.com/IlP4rAd0xlI/IlP4rAd0xlI/output/snake.svg" alt="Snake animation" />
-
-###
-
-<a href="https://coff.ee/p4rad0x" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
